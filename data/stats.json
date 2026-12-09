@@ -1,0 +1,1653 @@
+{
+ "lexifina/lean-tax-models": {
+  "full_name": "lexifina/lean-tax-models",
+  "stars": 12,
+  "forks": 1,
+  "license": "CC0-1.0",
+  "created": "2026-11-26",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "language": "Lean"
+ },
+ "lexifina/global-law": {
+  "full_name": "lexifina/global-law",
+  "stars": 2485,
+  "forks": 232,
+  "license": "NOASSERTION",
+  "created": "2026-10-28",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "lexifina/lean-us-law": {
+  "full_name": "lexifina/lean-us-law",
+  "stars": 283,
+  "forks": 25,
+  "license": "CC0-1.0",
+  "created": "2026-12-05",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "nlaanait/us-tax-lean": {
+  "full_name": "nlaanait/us-tax-lean",
+  "stars": 1,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-06",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "language": "Lean"
+ },
+ "Trinkle23897/lean-us-ca-tax": {
+  "full_name": "Trinkle23897/lean-us-ca-tax",
+  "stars": 2,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-11-29",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "language": "Lean"
+ },
+ "peyton-thalman/retirement-tax-proofs": {
+  "full_name": "peyton-thalman/retirement-tax-proofs",
+  "stars": 0,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-02",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "language": "Lean"
+ },
+ "craneq-io/engine": {
+  "full_name": "craneq-io/engine",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-11-25",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "language": "Lean"
+ },
+ "bryanquocle/food-law-lean": {
+  "full_name": "bryanquocle/food-law-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "CyrusNuevoDia/lean-san-francisco-law": {
+  "full_name": "CyrusNuevoDia/lean-san-francisco-law",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "richardsondx/lean-canadian-law": {
+  "full_name": "richardsondx/lean-canadian-law",
+  "stars": 213,
+  "forks": 19,
+  "license": "NOASSERTION",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "Fink692/Lean-Law": {
+  "full_name": "Fink692/Lean-Law",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "derekblair/canadian-law-lean": {
+  "full_name": "derekblair/canadian-law-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "richardsondx/lean-alberta-law": {
+  "full_name": "richardsondx/lean-alberta-law",
+  "stars": 1,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "richardsondx/lean-ontario-law": {
+  "full_name": "richardsondx/lean-ontario-law",
+  "stars": 11,
+  "forks": 1,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "jaxson/lean-on-law": {
+  "full_name": "jaxson/lean-on-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "andrewkoumoudjian/lean-qc-law": {
+  "full_name": "andrewkoumoudjian/lean-qc-law",
+  "stars": 10,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "hristovassilev/lean-montreal-law": {
+  "full_name": "hristovassilev/lean-montreal-law",
+  "stars": 7,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "CyrusNuevoDia/lean-toronto-law": {
+  "full_name": "CyrusNuevoDia/lean-toronto-law",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "oldsnakenewtrik/lean-london-ont-law": {
+  "full_name": "oldsnakenewtrik/lean-london-ont-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "meetr1912/lean-halifax-law": {
+  "full_name": "meetr1912/lean-halifax-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "CoyStan/lean-mexican-law": {
+  "full_name": "CoyStan/lean-mexican-law",
+  "stars": 5,
+  "forks": 1,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "nicolasburtey/el-salvador-laws": {
+  "full_name": "nicolasburtey/el-salvador-laws",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "jnmarti/lean-tax-sv": {
+  "full_name": "jnmarti/lean-tax-sv",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "lexifina/lean-brazil-law": {
+  "full_name": "lexifina/lean-brazil-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-06",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "bruno-lambreht/lean-br-law": {
+  "full_name": "bruno-lambreht/lean-br-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "themrzmaster/compilalei": {
+  "full_name": "themrzmaster/compilalei",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "brenorb/leis-formais": {
+  "full_name": "brenorb/leis-formais",
+  "stars": 1,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "gdavidss/direito-em-lean": {
+  "full_name": "gdavidss/direito-em-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "renoirvieir4/lean-brazilian-civil-code": {
+  "full_name": "renoirvieir4/lean-brazilian-civil-code",
+  "stars": 80,
+  "forks": 5,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "renoirvieir4/lean-brazilian-criminal-code": {
+  "full_name": "renoirvieir4/lean-brazilian-criminal-code",
+  "stars": 16,
+  "forks": 1,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "renoirvieir4/lean-brazilian-federal-constitution": {
+  "full_name": "renoirvieir4/lean-brazilian-federal-constitution",
+  "stars": 1,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "simiao-cavalcante/erros-logicos-cf88": {
+  "full_name": "simiao-cavalcante/erros-logicos-cf88",
+  "stars": 2,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "VictorGSchneider/lean-lei-br": {
+  "full_name": "VictorGSchneider/lean-lei-br",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "kalbornoz-vibe/br-tax-lean": {
+  "full_name": "kalbornoz-vibe/br-tax-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "franklinbaldo/leandro": {
+  "full_name": "franklinbaldo/leandro",
+  "stars": 2,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-09-24",
+  "pushed": "2026-09-25",
+  "archived": false,
+  "language": "Lean"
+ },
+ "elcomparemaquito/ley-chilena-lean": {
+  "full_name": "elcomparemaquito/ley-chilena-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "augusto-rehfeldt/ar-law-proofs": {
+  "full_name": "augusto-rehfeldt/ar-law-proofs",
+  "stars": 1,
+  "forks": 0,
+  "license": null,
+  "created": "2026-11-24",
+  "pushed": "2026-11-24",
+  "archived": false,
+  "language": "Lean"
+ },
+ "lexifina/lean-eu-law": {
+  "full_name": "lexifina/lean-eu-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-07",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "MaCeeeee/konflikt-lesarten": {
+  "full_name": "MaCeeeee/konflikt-lesarten",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "language": "Lean"
+ },
+ "alecgard/uk-law-as-lean": {
+  "full_name": "alecgard/uk-law-as-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "devitltduk/uk-tax-lean": {
+  "full_name": "devitltduk/uk-tax-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-11-27",
+  "pushed": "2026-11-28",
+  "archived": false,
+  "language": "Lean"
+ },
+ "James-AdaptIntel/uk-proved-rules": {
+  "full_name": "James-AdaptIntel/uk-proved-rules",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Bend"
+ },
+ "PrinceOfWales-1/welsh-law-lean": {
+  "full_name": "PrinceOfWales-1/welsh-law-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "benfavre/impots-lean": {
+  "full_name": "benfavre/impots-lean",
+  "stars": 1,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "s5gw2wc849-lang/cotisations-sociales-et-patronales": {
+  "full_name": "s5gw2wc849-lang/cotisations-sociales-et-patronales",
+  "stars": 1,
+  "forks": 0,
+  "license": null,
+  "created": "2026-10-10",
+  "pushed": "2026-10-10",
+  "archived": false,
+  "language": "Lean"
+ },
+ "lulgabc/codes-fr": {
+  "full_name": "lulgabc/codes-fr",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "0hEve/lean-german-law": {
+  "full_name": "0hEve/lean-german-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "dg996/dvns-law": {
+  "full_name": "dg996/dvns-law",
+  "stars": 32,
+  "forks": 2,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "VKappaKV/Lupo": {
+  "full_name": "VKappaKV/Lupo",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "alektebel/boe2lean": {
+  "full_name": "alektebel/boe2lean",
+  "stars": 1,
+  "forks": 1,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "PabloPC05/lean-ley-espanola": {
+  "full_name": "PabloPC05/lean-ley-espanola",
+  "stars": 0,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "swissspidy/lean-ch-law": {
+  "full_name": "swissspidy/lean-ch-law",
+  "stars": 1,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "haraldschilly/austrian-law-lean": {
+  "full_name": "haraldschilly/austrian-law-lean",
+  "stars": 3,
+  "forks": 1,
+  "license": "Apache-2.0",
+  "created": "2026-12-03",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "GustavFredrikson/lean-swedish-law": {
+  "full_name": "GustavFredrikson/lean-swedish-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "olebird/lean-norway-law": {
+  "full_name": "olebird/lean-norway-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "UALNT/lean-danish-law": {
+  "full_name": "UALNT/lean-danish-law",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "grootstebozewolf/nl-law-rocq": {
+  "full_name": "grootstebozewolf/nl-law-rocq",
+  "stars": 0,
+  "forks": 0,
+  "license": "EUPL-1.2",
+  "created": "2026-11-25",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Rocq Prover"
+ },
+ "michalasobczak/nomystria-polskie-prawo-lean": {
+  "full_name": "michalasobczak/nomystria-polskie-prawo-lean",
+  "stars": 4,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "ok-co/pllex": {
+  "full_name": "ok-co/pllex",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "marekkowalczyk/polish-law-lean": {
+  "full_name": "marekkowalczyk/polish-law-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-13",
+  "pushed": "2026-11-13",
+  "archived": false,
+  "language": "Lean"
+ },
+ "thewulf7/lean-cz-law": {
+  "full_name": "thewulf7/lean-cz-law",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "darwin/lean-czech-law": {
+  "full_name": "darwin/lean-czech-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "tomzorz/lean-hu-law": {
+  "full_name": "tomzorz/lean-hu-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "lexifina/lean-romania-law": {
+  "full_name": "lexifina/lean-romania-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-06",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "language": "Lean"
+ },
+ "mfurkanakinci/lean-turkish-law": {
+  "full_name": "mfurkanakinci/lean-turkish-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "MicaelZaretsky/rflaw": {
+  "full_name": "MicaelZaretsky/rflaw",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-26",
+  "pushed": "2026-11-27",
+  "archived": false,
+  "language": "Lean"
+ },
+ "YinkaiYu/lean-cn-law": {
+  "full_name": "YinkaiYu/lean-cn-law",
+  "stars": 10,
+  "forks": 5,
+  "license": "NOASSERTION",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "ai-yang/china-law-lean-atlas": {
+  "full_name": "ai-yang/china-law-lean-atlas",
+  "stars": 1,
+  "forks": 0,
+  "license": null,
+  "created": "2026-11-27",
+  "pushed": "2026-11-27",
+  "archived": false,
+  "language": "HTML"
+ },
+ "hrf666666/china-tax-lean": {
+  "full_name": "hrf666666/china-tax-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-27",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "language": "Lean"
+ },
+ "liyiliuxingyu/china-criminal-law-formalization": {
+  "full_name": "liyiliuxingyu/china-criminal-law-formalization",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-11-24",
+  "pushed": "2026-11-25",
+  "archived": false,
+  "language": "Lean"
+ },
+ "Witmanyin/lean-macau-law": {
+  "full_name": "Witmanyin/lean-macau-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "yu2001-s/lean-tw-law": {
+  "full_name": "yu2001-s/lean-tw-law",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "JUCK-Kurohasu/law-jp-lean": {
+  "full_name": "JUCK-Kurohasu/law-jp-lean",
+  "stars": 3,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "eightman999/jp-law-lean": {
+  "full_name": "eightman999/jp-law-lean",
+  "stars": 1,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "takanotaiga/jp-law-verification-": {
+  "full_name": "takanotaiga/jp-law-verification-",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "Unjuno/japan-tax-law-lean": {
+  "full_name": "Unjuno/japan-tax-law-lean",
+  "stars": 2,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-14",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "bokuweb/lawean": {
+  "full_name": "bokuweb/lawean",
+  "stars": 2,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-09-20",
+  "pushed": "2026-10-04",
+  "archived": false,
+  "language": "Lean"
+ },
+ "klaw-lean4/klaw-lean4": {
+  "full_name": "klaw-lean4/klaw-lean4",
+  "stars": 2,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "kuil09/korea-constitution-lean": {
+  "full_name": "kuil09/korea-constitution-lean",
+  "stars": 2,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "hermesheekon-ctrl/FormalizeLaw-KR": {
+  "full_name": "hermesheekon-ctrl/FormalizeLaw-KR",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-11-30",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "language": "Lean"
+ },
+ "seungmiyoon/lean-law-ext": {
+  "full_name": "seungmiyoon/lean-law-ext",
+  "stars": 1,
+  "forks": 0,
+  "license": null,
+  "created": "2026-09-10",
+  "pushed": "2026-09-10",
+  "archived": false,
+  "language": "Lean"
+ },
+ "saientropy/lean-indian-law": {
+  "full_name": "saientropy/lean-indian-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "syedazeez337/lean-indian-constitution": {
+  "full_name": "syedazeez337/lean-indian-constitution",
+  "stars": 0,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "pragyaangaur/BNS-Lean-Check": {
+  "full_name": "pragyaangaur/BNS-Lean-Check",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Lean"
+ },
+ "sayyadirfanali/dhaal": {
+  "full_name": "sayyadirfanali/dhaal",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-08",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "language": "Lean"
+ },
+ "thoriqakbar0/hukum-id-lean": {
+  "full_name": "thoriqakbar0/hukum-id-lean",
+  "stars": 7,
+  "forks": 1,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "muahahaha55/LexProof": {
+  "full_name": "muahahaha55/LexProof",
+  "stars": 1,
+  "forks": 0,
+  "license": null,
+  "created": "2026-10-22",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "chaitanyarahalkar/australia-lean": {
+  "full_name": "chaitanyarahalkar/australia-lean",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "edu-ap/legal-lean": {
+  "full_name": "edu-ap/legal-lean",
+  "stars": 8,
+  "forks": 3,
+  "license": "MIT",
+  "created": "2026-03-24",
+  "pushed": "2026-06-11",
+  "archived": false,
+  "language": "Lean"
+ },
+ "pascalandy/lean-corpus-template": {
+  "full_name": "pascalandy/lean-corpus-template",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "anosatsuk124/intensional-law": {
+  "full_name": "anosatsuk124/intensional-law",
+  "stars": 0,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "Coeternal-LLC/law-dsl": {
+  "full_name": "Coeternal-LLC/law-dsl",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "mehdievaltimes/legalean": {
+  "full_name": "mehdievaltimes/legalean",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-09-06",
+  "pushed": "2026-09-07",
+  "archived": false,
+  "language": "Python"
+ },
+ "bjoernkjoshanssen/deontic": {
+  "full_name": "bjoernkjoshanssen/deontic",
+  "stars": 2,
+  "forks": 0,
+  "license": null,
+  "created": "2025-02-14",
+  "pushed": "2026-06-07",
+  "archived": false,
+  "language": "Lean"
+ },
+ "Sashamine/verified-contract-settlement": {
+  "full_name": "Sashamine/verified-contract-settlement",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-08",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "samarthg123/math157-finalproject-law-lean": {
+  "full_name": "samarthg123/math157-finalproject-law-lean",
+  "stars": 1,
+  "forks": 0,
+  "license": null,
+  "created": "2026-04-29",
+  "pushed": "2026-06-06",
+  "archived": false,
+  "language": "Lean"
+ },
+ "snissn/lean-us-law-index": {
+  "full_name": "snissn/lean-us-law-index",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-08",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Go"
+ },
+ "bkharrat/lexpro-errors": {
+  "full_name": "bkharrat/lexpro-errors",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "yuumani/jalaw-lineage": {
+  "full_name": "yuumani/jalaw-lineage",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-06",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "language": "Python"
+ },
+ "CatalaLang/catala": {
+  "full_name": "CatalaLang/catala",
+  "stars": 2477,
+  "forks": 132,
+  "license": "Apache-2.0",
+  "created": "2020-04-17",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "OCaml"
+ },
+ "CatalaLang/catala-examples": {
+  "full_name": "CatalaLang/catala-examples",
+  "stars": 19,
+  "forks": 9,
+  "license": "Apache-2.0",
+  "created": "2023-10-17",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "OCaml"
+ },
+ "vvaldo1/catala-tax": {
+  "full_name": "vvaldo1/catala-tax",
+  "stars": 0,
+  "forks": 0,
+  "license": "AGPL-3.0",
+  "created": "2026-12-05",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": null
+ },
+ "MLanguage/mlang": {
+  "full_name": "MLanguage/mlang",
+  "stars": 205,
+  "forks": 16,
+  "license": "GPL-3.0",
+  "created": "2020-12-05",
+  "pushed": "2026-01-20",
+  "archived": false,
+  "language": "Forth"
+ },
+ "openfisca/openfisca-france": {
+  "full_name": "openfisca/openfisca-france",
+  "stars": 322,
+  "forks": 120,
+  "license": null,
+  "created": "2013-12-29",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "language": "Python"
+ },
+ "BetterRules/openfisca-aotearoa": {
+  "full_name": "BetterRules/openfisca-aotearoa",
+  "stars": 45,
+  "forks": 23,
+  "license": "AGPL-3.0",
+  "created": "2018-04-11",
+  "pushed": "2025-03-13",
+  "archived": false,
+  "language": "Python"
+ },
+ "PolicyEngine/policyengine-us": {
+  "full_name": "PolicyEngine/policyengine-us",
+  "stars": 182,
+  "forks": 228,
+  "license": "AGPL-3.0",
+  "created": "2021-06-23",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "PolicyEngine/policyengine-uk": {
+  "full_name": "PolicyEngine/policyengine-uk",
+  "stars": 54,
+  "forks": 34,
+  "license": "AGPL-3.0",
+  "created": "2020-08-05",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "PolicyEngine/policyengine-canada": {
+  "full_name": "PolicyEngine/policyengine-canada",
+  "stars": 20,
+  "forks": 35,
+  "license": "AGPL-3.0",
+  "created": "2022-10-18",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "language": "Python"
+ },
+ "ttsim-dev/gettsim": {
+  "full_name": "ttsim-dev/gettsim",
+  "stars": 75,
+  "forks": 33,
+  "license": "AGPL-3.0",
+  "created": "2019-07-15",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "language": "Python"
+ },
+ "PSLmodels/Tax-Calculator": {
+  "full_name": "PSLmodels/Tax-Calculator",
+  "stars": 328,
+  "forks": 169,
+  "license": "NOASSERTION",
+  "created": "2014-07-29",
+  "pushed": "2026-11-22",
+  "archived": false,
+  "language": "Python"
+ },
+ "IRS-Public/fact-graph": {
+  "full_name": "IRS-Public/fact-graph",
+  "stars": 435,
+  "forks": 52,
+  "license": "NOASSERTION",
+  "created": "2025-09-19",
+  "pushed": "2026-09-01",
+  "archived": false,
+  "language": "Scala"
+ },
+ "TheAxiomFoundation/rulespec-us": {
+  "full_name": "TheAxiomFoundation/rulespec-us",
+  "stars": 3,
+  "forks": 4,
+  "license": "CC-BY-4.0",
+  "created": "2025-12-11",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "betagouv/mon-entreprise": {
+  "full_name": "betagouv/mon-entreprise",
+  "stars": 339,
+  "forks": 112,
+  "license": "MIT",
+  "created": "2016-06-15",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "TypeScript"
+ },
+ "NederlandseDigitaleDienst/regelrecht": {
+  "full_name": "NederlandseDigitaleDienst/regelrecht",
+  "stars": 31,
+  "forks": 14,
+  "license": "EUPL-1.2",
+  "created": "2025-11-10",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Rust"
+ },
+ "legalese/l4-ide": {
+  "full_name": "legalese/l4-ide",
+  "stars": 17,
+  "forks": 5,
+  "license": "NOASSERTION",
+  "created": "2025-06-27",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Haskell"
+ },
+ "legalese/commons": {
+  "full_name": "legalese/commons",
+  "stars": 2,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-08-02",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "language": "HTML"
+ },
+ "Lexpedite/blawx": {
+  "full_name": "Lexpedite/blawx",
+  "stars": 162,
+  "forks": 20,
+  "license": "MIT",
+  "created": "2020-01-02",
+  "pushed": "2024-11-01",
+  "archived": false,
+  "language": "HTML"
+ },
+ "LogicalContractsOrg/LogicalEnglish2": {
+  "full_name": "LogicalContractsOrg/LogicalEnglish2",
+  "stars": 22,
+  "forks": 3,
+  "license": "Apache-2.0",
+  "created": "2026-03-31",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Prolog"
+ },
+ "oasis-tcs/legalruleml": {
+  "full_name": "oasis-tcs/legalruleml",
+  "stars": 56,
+  "forks": 5,
+  "license": "NOASSERTION",
+  "created": "2018-03-09",
+  "pushed": "2020-07-19",
+  "archived": false,
+  "language": null
+ },
+ "dapreco/daprecokb": {
+  "full_name": "dapreco/daprecokb",
+  "stars": 9,
+  "forks": 5,
+  "license": null,
+  "created": "2018-06-20",
+  "pushed": "2026-09-29",
+  "archived": false,
+  "language": null
+ },
+ "cool-japan/legalis": {
+  "full_name": "cool-japan/legalis",
+  "stars": 58,
+  "forks": 6,
+  "license": "Apache-2.0",
+  "created": "2025-12-12",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Rust"
+ },
+ "mjbommar/axeyum": {
+  "full_name": "mjbommar/axeyum",
+  "stars": 1,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-06-10",
+  "pushed": "2026-11-09",
+  "archived": false,
+  "language": "Rust"
+ },
+ "Smart-Contract-Modelling-uOttawa/Symboleo-IDE": {
+  "full_name": "Smart-Contract-Modelling-uOttawa/Symboleo-IDE",
+  "stars": 20,
+  "forks": 8,
+  "license": "MIT",
+  "created": "2020-05-12",
+  "pushed": "2024-10-10",
+  "archived": false,
+  "language": "Xtend"
+ },
+ "accordproject/cicero-template-library": {
+  "full_name": "accordproject/cicero-template-library",
+  "stars": 89,
+  "forks": 138,
+  "license": "Apache-2.0",
+  "created": "2017-11-02",
+  "pushed": "2026-11-25",
+  "archived": false,
+  "language": "HTML"
+ },
+ "legalese/legal-formalization-resources": {
+  "full_name": "legalese/legal-formalization-resources",
+  "stars": 3,
+  "forks": 1,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": null
+ },
+ "lszoszk/lean-law-map": {
+  "full_name": "lszoszk/lean-law-map",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "HTML"
+ },
+ "lexifina/tax-code-search": {
+  "full_name": "lexifina/tax-code-search",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-02",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "language": "Python"
+ },
+ "lexifina/tax-calculator-search": {
+  "full_name": "lexifina/tax-calculator-search",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-02",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "language": "Python"
+ },
+ "lexifina/tax-calculator-benchmarks": {
+  "full_name": "lexifina/tax-calculator-benchmarks",
+  "stars": 0,
+  "forks": 0,
+  "license": "CC0-1.0",
+  "created": "2026-12-04",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "language": "Python"
+ },
+ "takahiroanno/ai-law-refactoring": {
+  "full_name": "takahiroanno/ai-law-refactoring",
+  "stars": 22,
+  "forks": 1,
+  "license": "MIT",
+  "created": "2026-09-24",
+  "pushed": "2026-10-05",
+  "archived": false,
+  "language": "Python"
+ },
+ "IRS-Public/direct-file": {
+  "full_name": "IRS-Public/direct-file",
+  "stars": 4800,
+  "forks": 1383,
+  "license": "NOASSERTION",
+  "created": "2025-05-19",
+  "pushed": "2026-06-11",
+  "archived": false,
+  "language": "JavaScript"
+ },
+ "TheAxiomFoundation/axiom-rules-engine": {
+  "full_name": "TheAxiomFoundation/axiom-rules-engine",
+  "stars": 6,
+  "forks": 4,
+  "license": "MIT",
+  "created": "2025-11-29",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "language": "Rust"
+ },
+ "SWI-Prolog/sCASP": {
+  "full_name": "SWI-Prolog/sCASP",
+  "stars": 50,
+  "forks": 8,
+  "license": "Apache-2.0",
+  "created": "2022-09-19",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "language": "Prolog"
+ },
+ "stipula-language/stipula": {
+  "full_name": "stipula-language/stipula",
+  "stars": 4,
+  "forks": 1,
+  "license": null,
+  "created": "2022-07-01",
+  "pushed": "2025-10-08",
+  "archived": false,
+  "language": "Java"
+ },
+ "francois-hublet/lex": {
+  "full_name": "francois-hublet/lex",
+  "stars": 3,
+  "forks": 0,
+  "license": null,
+  "created": "2025-04-15",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "language": "Python"
+ },
+ "grantcv1/eu-gdpr-2016-679": {
+  "full_name": "grantcv1/eu-gdpr-2016-679",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-04",
+  "pushed": "2026-11-04",
+  "archived": false,
+  "language": "HTML"
+ },
+ "FelixGraeber/leanrecht": {
+  "full_name": "FelixGraeber/leanrecht",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "zmrlk/lean-prawo": {
+  "full_name": "zmrlk/lean-prawo",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "matchy126/jobungo": {
+  "full_name": "matchy126/jobungo",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "JavaScript"
+ },
+ "vinicius-pi/SeldenLean": {
+  "full_name": "vinicius-pi/SeldenLean",
+  "stars": 0,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "vinicius-pi/PrecedentLean-Capstone": {
+  "full_name": "vinicius-pi/PrecedentLean-Capstone",
+  "stars": 0,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "Ilmialfa/undang": {
+  "full_name": "Ilmialfa/undang",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-05",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "language": "TypeScript"
+ },
+ "moersberger-cmd/arbzg-check": {
+  "full_name": "moersberger-cmd/arbzg-check",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "TheAxiomFoundation/rulespec-tw": {
+  "full_name": "TheAxiomFoundation/rulespec-tw",
+  "stars": 1,
+  "forks": 1,
+  "license": null,
+  "created": "2026-11-25",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": null
+ },
+ "PolicyEngine/crosscheck": {
+  "full_name": "PolicyEngine/crosscheck",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-11",
+  "pushed": "2026-11-30",
+  "archived": false,
+  "language": null
+ },
+ "openfisca/openfisca-CH-SG": {
+  "full_name": "openfisca/openfisca-CH-SG",
+  "stars": 0,
+  "forks": 2,
+  "license": "AGPL-3.0",
+  "created": "2026-11-07",
+  "pushed": "2026-11-07",
+  "archived": false,
+  "language": "Python"
+ },
+ "sayyadirfanali/murabaha": {
+  "full_name": "sayyadirfanali/murabaha",
+  "stars": 0,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-11-14",
+  "pushed": "2026-11-16",
+  "archived": false,
+  "language": "Lean"
+ },
+ "laubeing-droid/legal-math-modeling": {
+  "full_name": "laubeing-droid/legal-math-modeling",
+  "stars": 4,
+  "forks": 0,
+  "license": "NOASSERTION",
+  "created": "2026-06-15",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "laubeing-droid/juris-calculus": {
+  "full_name": "laubeing-droid/juris-calculus",
+  "stars": 2,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-06-01",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Python"
+ },
+ "jhhuh/deontic": {
+  "full_name": "jhhuh/deontic",
+  "stars": 6,
+  "forks": 0,
+  "license": "AGPL-3.0",
+  "created": "2026-03-06",
+  "pushed": "2026-03-07",
+  "archived": false,
+  "language": "Haskell"
+ },
+ "taylee9809/budongsan-tax": {
+  "full_name": "taylee9809/budongsan-tax",
+  "stars": 2,
+  "forks": 0,
+  "license": "AGPL-3.0",
+  "created": "2026-10-08",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "language": "Python"
+ },
+ "Wolfgangrush/dpdp-law-to-code": {
+  "full_name": "Wolfgangrush/dpdp-law-to-code",
+  "stars": 2,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-05-21",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "language": "Python"
+ },
+ "compiled-ai-labs/tax-rules-compiler": {
+  "full_name": "compiled-ai-labs/tax-rules-compiler",
+  "stars": 1,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-07-04",
+  "pushed": "2026-07-27",
+  "archived": false,
+  "language": "Python"
+ },
+ "eliask/lawvm": {
+  "full_name": "eliask/lawvm",
+  "stars": 14,
+  "forks": 3,
+  "license": "MIT",
+  "created": "2026-04-25",
+  "pushed": "2026-07-12",
+  "archived": false,
+  "language": "Python"
+ },
+ "sboghossian/nomos": {
+  "full_name": "sboghossian/nomos",
+  "stars": 23,
+  "forks": 5,
+  "license": "NOASSERTION",
+  "created": "2026-04-20",
+  "pushed": "2026-04-21",
+  "archived": false,
+  "language": "TypeScript"
+ },
+ "Futuruna/futuruna": {
+  "full_name": "Futuruna/futuruna",
+  "stars": 2,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2026-08-15",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Rust"
+ },
+ "gvdgdo/Defeasible-Deontic-Logic": {
+  "full_name": "gvdgdo/Defeasible-Deontic-Logic",
+  "stars": 18,
+  "forks": 5,
+  "license": null,
+  "created": "2023-02-16",
+  "pushed": "2026-11-22",
+  "archived": false,
+  "language": "Classic ASP"
+ },
+ "ovidiomanteiga/deolingo": {
+  "full_name": "ovidiomanteiga/deolingo",
+  "stars": 6,
+  "forks": 0,
+  "license": "MIT",
+  "created": "2023-10-28",
+  "pushed": "2025-12-16",
+  "archived": false,
+  "language": "Python"
+ },
+ "I-O-Logic/iol-workbench": {
+  "full_name": "I-O-Logic/iol-workbench",
+  "stars": 2,
+  "forks": 0,
+  "license": "GPL-3.0",
+  "created": "2020-06-08",
+  "pushed": "2021-07-20",
+  "archived": false,
+  "language": "JavaScript"
+ },
+ "BrainyBlaze/mistaber": {
+  "full_name": "BrainyBlaze/mistaber",
+  "stars": 4,
+  "forks": 1,
+  "license": "Apache-2.0",
+  "created": "2026-01-21",
+  "pushed": "2026-08-07",
+  "archived": false,
+  "language": "Python"
+ },
+ "edithatogo/rac-conformance": {
+  "full_name": "edithatogo/rac-conformance",
+  "stars": 1,
+  "forks": 0,
+  "license": "Apache-2.0",
+  "created": "2026-07-06",
+  "pushed": "2026-11-19",
+  "archived": false,
+  "language": "Python"
+ },
+ "openfisca/openfisca-core": {
+  "full_name": "openfisca/openfisca-core",
+  "stars": 254,
+  "forks": 100,
+  "license": "AGPL-3.0",
+  "created": "2013-12-29",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Python"
+ },
+ "openfisca/country-template": {
+  "full_name": "openfisca/country-template",
+  "stars": 45,
+  "forks": 20,
+  "license": "AGPL-3.0",
+  "created": "2017-03-06",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "language": "Python"
+ },
+ "platonicsocrates/lean-us-tax-code": {
+  "full_name": "platonicsocrates/lean-us-tax-code",
+  "stars": 0,
+  "forks": 0,
+  "license": null,
+  "created": "2026-12-09",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "language": "Lean"
+ },
+ "https://gitlab.com/eflint/haskell-implementation": {
+  "full_name": "eflint/haskell-implementation",
+  "host": "gitlab.com",
+  "stars": 4,
+  "forks": 7,
+  "license": "BSD-3-Clause",
+  "created": "2020-07-05",
+  "pushed": "2026-08-24",
+  "archived": false
+ },
+ "_checked": "2026-12-09"
+}
