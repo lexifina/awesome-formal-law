@@ -699,12 +699,6 @@
    "method": "Catala"
   },
   {
-   "repo": "vvaldo1/catala-tax",
-   "section": "approach",
-   "covers": "US federal income tax, 2025",
-   "method": "Catala"
-  },
-  {
    "repo": "MLanguage/mlang",
    "section": "approach",
    "covers": "French income tax",
@@ -916,13 +910,6 @@
    "method": "Rust, Lean 4"
   },
   {
-   "repo": "zmrlk/lean-prawo",
-   "section": "jurisdiction",
-   "region": "Europe",
-   "jurisdiction": "Poland",
-   "covers": "Selected Polish provisions with machine-checked proofs"
-  },
-  {
    "repo": "matchy126/jobungo",
    "section": "jurisdiction",
    "region": "Asia and Pacific",
@@ -972,11 +959,6 @@
    "section": "approach",
    "covers": "Canton of St. Gallen tax and benefits",
    "method": "OpenFisca"
-  },
-  {
-   "repo": "sayyadirfanali/murabaha",
-   "section": "framework",
-   "covers": "A Murabaha (cost-plus deferred sale) contract as checked invariants"
   },
   {
    "repo": "laubeing-droid/legal-math-modeling",
@@ -1059,12 +1041,6 @@
    "method": "JavaScript"
   },
   {
-   "repo": "BrainyBlaze/mistaber",
-   "section": "approach",
-   "covers": "Jewish law (halacha) under several authorities",
-   "method": "ASP"
-  },
-  {
    "repo": "edithatogo/rac-conformance",
    "section": "tool",
    "covers": "Conformance tests and interchange contracts across rules-as-code engines"
@@ -1093,6 +1069,251 @@
    "section": "approach",
    "covers": "eFLINT, a language for executable norm specifications: reference implementation",
    "method": "eFLINT"
+  },
+  {
+   "repo": "lexifina/lean-africa-law",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "African countries",
+   "covers": "African law in force, country by country: 7 countries so far"
+  },
+  {
+   "repo": "lefttocodify/open-world-laws",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "Many countries",
+   "covers": "The world's written law, one topic in one jurisdiction at a time"
+  },
+  {
+   "repo": "kayarabettu-gif/Lean-Madison-Law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States: Madison, Wisconsin",
+   "covers": "City law, starting with the Common Council rules"
+  },
+  {
+   "repo": "richardsondx/lean-british-columbia-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: British Columbia",
+   "covers": "Every statute and regulation in BC Laws"
+  },
+  {
+   "repo": "OdeenChang/ca-law-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada",
+   "covers": "All 5,874 federal Acts and regulations: structural audit"
+  },
+  {
+   "repo": "Jorgecamaraa/MexLawLean4",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Mexico",
+   "covers": "Federal legislation, with defeasible deontic logic and DOF timelines"
+  },
+  {
+   "repo": "dsanchezp18/leyes-ecuador-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Ecuador",
+   "covers": "Articles of the 2008 Constitution and the Labour Code"
+  },
+  {
+   "repo": "Cendar-Lab/constituicao-1988-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Brazil",
+   "covers": "The 1988 Federal Constitution"
+  },
+  {
+   "repo": "underlabs-ai/lean-br-tax-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Brazil",
+   "covers": "National Tax Code (Lei 5.172/1966) and related rules; computation as theorems"
+  },
+  {
+   "repo": "OdeenChang/uk-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "United Kingdom",
+   "covers": "159,689 statutes and statutory instruments: structural audit"
+  },
+  {
+   "repo": "OdeenChang/de-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Germany",
+   "covers": "Federal legislation from gesetze-im-internet.de: structural audit"
+  },
+  {
+   "repo": "KhalilouKarl/normvm",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Germany",
+   "covers": "Federal statutes compiled for symbolic execution",
+   "method": "Lean 4, Rust"
+  },
+  {
+   "repo": "KarstenKreh/gesetz-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Germany",
+   "covers": "Norms as definitions, legal consequences as checked theorems"
+  },
+  {
+   "repo": "dtsbourg/fr-law-formal",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "France",
+   "covers": "All 76 codes in force, 160,019 articles",
+   "method": "Lean 4, Z3"
+  },
+  {
+   "repo": "degrootruben/lean-dutch-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Netherlands",
+   "covers": "Every national regulation in force; 581k cross-references checked"
+  },
+  {
+   "repo": "SirMacke/sweden-agency-regulations",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Sweden",
+   "covers": "Agency regulations that cite repealed law"
+  },
+  {
+   "repo": "tajo48/lean-pl-konstytucja",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Poland",
+   "covers": "The 1997 Constitution"
+  },
+  {
+   "repo": "RYucel/lean-kktc-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Northern Cyprus",
+   "covers": "Constitution, laws and regulations: structure and references"
+  },
+  {
+   "repo": "ovodilen/RF-Election-Law-Lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Russia",
+   "covers": "Federal and Tver region election law"
+  },
+  {
+   "repo": "Kuberwastaken/leanvidhan",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "India",
+   "covers": "The Constitution and every amendment to it"
+  },
+  {
+   "repo": "team-mirai/jp-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Japan",
+   "covers": "8,999 laws in force: references and wording errors"
+  },
+  {
+   "repo": "OdeenChang/jp-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Japan",
+   "covers": "All 9,442 laws from the e-Gov API: structural audit"
+  },
+  {
+   "repo": "andoseiryu-atlassupport/jp-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Japan",
+   "covers": "e-Gov laws: references, differing definitions, conflicting conditions"
+  },
+  {
+   "repo": "CodeBBakGoSu/krlaw",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "South Korea",
+   "covers": "1,732 statutes in force: broken citations, stale names, typos"
+  },
+  {
+   "repo": "hediwg13/krlaw-verify",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "South Korea",
+   "covers": "Framework Act on National Taxes with its decree and rules",
+   "method": "Lean 4, Z3"
+  },
+  {
+   "repo": "0xrsydn/lean-indonesian-law",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Indonesia",
+   "covers": "Amendment and revocation graph, checked against UU 12/2011"
+  },
+  {
+   "repo": "shinnc/malaysia-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Malaysia",
+   "covers": "Federal Constitution and six Acts: cross-references"
+  },
+  {
+   "repo": "aaronher1030-glitch/Lean-Formalization-Tax-code-of-the-Philippines",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Philippines",
+   "covers": "Core of the National Internal Revenue Code, with a checker for tax engines"
+  },
+  {
+   "repo": "bharara/lean-pakistan-constitution",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Pakistan",
+   "covers": "The Constitution, every Article as data"
+  },
+  {
+   "repo": "l0cka/lean-aus-law",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Australia",
+   "covers": "Commonwealth legislation: structural audit"
+  },
+  {
+   "repo": "djcopp/nz-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "New Zealand",
+   "covers": "Employment law in force"
+  },
+  {
+   "repo": "usv240/niyam-rulebook",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "India: Maharashtra",
+   "covers": "Welfare eligibility rules, each tied to its government order",
+   "method": "Python"
+  },
+  {
+   "repo": "lefttocodify/open-world-audits",
+   "section": "tool",
+   "covers": "Whole-corpus structural audits for Open World Laws"
+  },
+  {
+   "repo": "lexonian/lexon",
+   "section": "approach",
+   "covers": "Lexon: legal contracts in controlled English, compiled",
+   "method": "Lexon"
+  },
+  {
+   "repo": "Smart-Contract-Modelling-uOttawa/Symboleo-Compliance-Checker",
+   "section": "approach",
+   "covers": "Compliance checking for Symboleo contracts",
+   "method": "Symboleo"
   }
  ]
 }
