@@ -281,7 +281,7 @@
    "section": "jurisdiction",
    "region": "Europe",
    "jurisdiction": "European Union",
-   "covers": "26 EU acts (AI Act, GDPR, Data Act, DMA, DSA, DORA, CRA, eIDAS/NIS-2, Brussels Ia, Rome I/II, PLD, CRD, CCD2, UCTD, UCPD, Sale/Digital Content, PPWR, R2R) & 122 findings"
+   "covers": "30 EU acts (AI Act, GDPR, Data Act, DMA, DSA, DORA, CRA, eIDAS/NIS-2, DGA, P2B, Geoblocking, Brussels Ia, Rome I/II, PLD, CRD, CCD2, UCTD, UCPD, RAD, Sale/Digital Content, PPWR, R2R) & 151 findings"
   },
   {
    "repo": "MaCeeeee/konflikt-lesarten",
