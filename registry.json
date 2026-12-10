@@ -277,6 +277,13 @@
    "covers": "EU Treaties, Charter and acts; French and German law in force"
   },
   {
+   "repo": "pzauner/eu-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "European Union",
+   "covers": "EU regulations and directives: eIDAS, DMA, DSA, PPWR, Right to Repair"
+  },
+  {
    "repo": "MaCeeeee/konflikt-lesarten",
    "section": "jurisdiction",
    "region": "Europe",
