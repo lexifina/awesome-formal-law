@@ -1314,6 +1314,13 @@
    "section": "approach",
    "covers": "Compliance checking for Symboleo contracts",
    "method": "Symboleo"
+  },
+  {
+   "repo": "pzauner/eu-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "European Union",
+   "covers": "61 EU acts (AI Act, GDPR, Data Act, DMA, DSA, DORA, CRA, eIDAS, ePrivacy, NIS-2, CER, E-Commerce, GPSR, PSD2, PAD, SEPA, CBPR2, IFReg, AMLR, TFR II, MiCA, ESPR, Machinery, CPC, EAA, DSM, Trade Secrets, Whistleblower, Platform Work, Pay Transparency, Roaming, Open Internet/TSM, DGA, Open Data/HVD, P2B, Geoblocking, Brussels Ia, Rome I/II, PLD, CRD, Consumer ADR, CCD2, MCD, UCTD, UCPD, RAD, Sale/Digital Content, PPWR, Batteries, CSDDD, EUDR, Forced Labour, R2R) & 425 findings"
   }
  ]
 }
