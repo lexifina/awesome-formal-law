@@ -1,0 +1,52 @@
+name: Build
+# After each merge to main: rebuild the README lists, data/stats.json and docs/index.html from registry.json,
+# commit them if they changed, and publish docs/ to GitHub Pages.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check registry.json
+        run: python tools/check.py
+      - name: Build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/build.py
+      - name: Lint the README
+        run: npx -y awesome-lint ./README.md
+      - name: Commit the rebuilt files
+        run: |
+          git config user.name "Lexifina"
+          git config user.email "index@formal-law.invalid"
+          git add README.md data/stats.json docs/index.html
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "Rebuild the lists from registry.json"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

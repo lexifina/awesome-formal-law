@@ -13,7 +13,8 @@ A project belongs here if it is public and either formalises the law of a real j
    - `covers`: what it formalises, in under 15 words.
    - `method`: only when it is not Lean 4, such as `"Catala"` or `"Rocq"`.
    - For a project not on GitHub, give `"url"` (its full address) instead of `"repo"`.
-2. Run `python tools/build.py` to rebuild the lists in `README.md`.
-3. Open a pull request.
+2. Open a pull request that changes `registry.json` only. A check runs on it; `python tools/check.py` runs the same check locally.
+
+Leave `README.md`, `data/stats.json` and `docs/index.html` alone: they are rebuilt from `registry.json` after each merge.
 
 To change how your project is described, edit its entry the same way.
