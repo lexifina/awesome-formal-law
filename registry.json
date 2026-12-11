@@ -3,11 +3,50 @@
  "fields": {
   "repo": "GitHub owner/name",
   "url": "instead of repo, for a project hosted elsewhere: its full URL (GitLab URLs get stars and licence too)",
-  "section": "jurisdiction | framework | tool | approach | list",
-  "region": "for section=jurisdiction: Multi-jurisdiction | Americas | Europe | Asia and Pacific",
+  "section": "jurisdiction | framework | tool | approach | list | data",
+  "region": "for section=jurisdiction: Multi-jurisdiction | Americas | Europe | Asia and Pacific | Africa",
   "jurisdiction": "for section=jurisdiction: the place, as 'Country' or 'Country: State or city'",
   "covers": "what it formalises, in the maintainers' words, shortened",
-  "method": "how, when not Lean 4"
+  "method": "how, when not Lean 4: one or more of the names in `methods`, comma-separated"
+ },
+ "methods": {
+  "Lean 4": "Proof assistant",
+  "Rocq": "Proof assistant",
+  "Catala": "Legal rule language",
+  "L4": "Legal rule language",
+  "Symboleo": "Legal rule language",
+  "Stipula": "Legal rule language",
+  "Lex": "Legal rule language",
+  "Jobungo": "Legal rule language",
+  "UNDANG": "Legal rule language",
+  "Nomos": "Legal rule language",
+  "Futuruna": "Legal rule language",
+  "eFLINT": "Legal rule language",
+  "Lexon": "Legal rule language",
+  "Charter": "Legal rule language",
+  "Accord": "Legal rule language",
+  "Publicodes": "Legal rule language",
+  "M": "Legal rule language",
+  "OpenFisca": "Rules engine",
+  "RuleSpec": "Rules engine",
+  "Fact Graph": "Rules engine",
+  "YAML": "Rules engine",
+  "Prolog": "Logic programming",
+  "ASP": "Logic programming",
+  "s(CASP)": "Logic programming",
+  "Datalog": "Logic programming",
+  "Z3": "Solver or model checker",
+  "SMT": "Solver or model checker",
+  "TLA+": "Solver or model checker",
+  "LegalRuleML": "Standard or format",
+  "Akoma Ntoso": "Standard or format",
+  "Data format": "Standard or format",
+  "Python": "General-purpose code",
+  "Rust": "General-purpose code",
+  "Haskell": "General-purpose code",
+  "JavaScript": "General-purpose code",
+  "Go": "General-purpose code",
+  "Bend": "General-purpose code"
  },
  "entries": [
   {
@@ -19,10 +58,8 @@
   },
   {
    "repo": "lexifina/global-law",
-   "section": "jurisdiction",
-   "region": "Multi-jurisdiction",
-   "jurisdiction": "Many countries",
-   "covers": "Law of many countries as Git histories, one repository per jurisdiction or court, with Lean proofs and tax models"
+   "section": "data",
+   "covers": "The law of many countries as Git histories, one repository per country, state or court"
   },
   {
    "repo": "lexifina/lean-us-law",
@@ -477,7 +514,7 @@
    "covers": "Russian law and tax"
   },
   {
-   "repo": "YinkaiYu/lean-cn-law",
+   "repo": "lean-cn-law/lean-cn-law",
    "section": "jurisdiction",
    "region": "Asia and Pacific",
    "jurisdiction": "China",
@@ -654,17 +691,13 @@
   {
    "repo": "mehdievaltimes/legalean",
    "section": "framework",
-   "covers": "Statute excerpts to deontic rules; conflicts proved"
+   "covers": "Statute excerpts to deontic rules; conflicts proved",
+   "method": "Python, Lean 4"
   },
   {
    "repo": "bjoernkjoshanssen/deontic",
    "section": "framework",
    "covers": "Deontic logic: contrary-to-duty obligations"
-  },
-  {
-   "repo": "Sashamine/verified-contract-settlement",
-   "section": "framework",
-   "covers": "Multi-issue contract settlements, verified"
   },
   {
    "repo": "samarthg123/math157-finalproject-law-lean",
@@ -674,17 +707,20 @@
   {
    "repo": "snissn/lean-us-law-index",
    "section": "tool",
-   "covers": "Search and fault atlas for lexifina/lean-us-law"
+   "covers": "Search and fault atlas for lexifina/lean-us-law",
+   "method": "Go"
   },
   {
    "repo": "bkharrat/lexpro-errors",
    "section": "tool",
-   "covers": "Map of the errors in US federal law, from lexifina/lean-us-law"
+   "covers": "Map of the errors in US federal law, from lexifina/lean-us-law",
+   "method": "Python"
   },
   {
    "repo": "yuumani/jalaw-lineage",
    "section": "tool",
-   "covers": "Stable IDs for Japanese provisions across renumbering"
+   "covers": "Stable IDs for Japanese provisions across renumbering",
+   "method": "Python"
   },
   {
    "repo": "CatalaLang/catala",
@@ -842,20 +878,18 @@
   },
   {
    "repo": "lexifina/tax-code-search",
-   "section": "jurisdiction",
-   "region": "Multi-jurisdiction",
-   "jurisdiction": "Many tax systems",
-   "covers": "Drafting faults in tax law, with the laws searched and every finding"
+   "section": "data",
+   "covers": "Drafting faults found in tax law, with the list of laws searched"
   },
   {
    "repo": "lexifina/tax-calculator-search",
-   "section": "tool",
-   "covers": "Official tax calculators checked against lexifina/lean-tax-models and the statute"
+   "section": "data",
+   "covers": "Official tax calculators checked against lexifina/lean-tax-models: the findings"
   },
   {
    "repo": "lexifina/tax-calculator-benchmarks",
-   "section": "tool",
-   "covers": "Test cases for checking tax calculators against lexifina/lean-tax-models"
+   "section": "data",
+   "covers": "Test cases for tax calculators, checked against lexifina/lean-tax-models"
   },
   {
    "repo": "takahiroanno/ai-law-refactoring",
@@ -952,7 +986,8 @@
   {
    "repo": "PolicyEngine/crosscheck",
    "section": "tool",
-   "covers": "A shared row format for comparing tax-benefit models case by case"
+   "covers": "A shared row format for comparing tax-benefit models case by case",
+   "method": "Data format"
   },
   {
    "repo": "openfisca/openfisca-CH-SG",
@@ -1008,7 +1043,8 @@
   {
    "repo": "eliask/lawvm",
    "section": "tool",
-   "covers": "Amendment acts compiled into point-in-time legal text"
+   "covers": "Amendment acts compiled into point-in-time legal text",
+   "method": "Python"
   },
   {
    "repo": "sboghossian/nomos",
@@ -1043,7 +1079,8 @@
   {
    "repo": "edithatogo/rac-conformance",
    "section": "tool",
-   "covers": "Conformance tests and interchange contracts across rules-as-code engines"
+   "covers": "Conformance tests and interchange contracts across rules-as-code engines",
+   "method": "Python"
   },
   {
    "repo": "openfisca/openfisca-core",
@@ -1125,13 +1162,6 @@
    "region": "Americas",
    "jurisdiction": "Brazil",
    "covers": "The 1988 Federal Constitution"
-  },
-  {
-   "repo": "underlabs-ai/lean-br-tax-law",
-   "section": "jurisdiction",
-   "region": "Americas",
-   "jurisdiction": "Brazil",
-   "covers": "National Tax Code (Lei 5.172/1966) and related rules; computation as theorems"
   },
   {
    "repo": "OdeenChang/uk-law-lean",
@@ -1249,13 +1279,6 @@
    "method": "Lean 4, Z3"
   },
   {
-   "repo": "0xrsydn/lean-indonesian-law",
-   "section": "jurisdiction",
-   "region": "Asia and Pacific",
-   "jurisdiction": "Indonesia",
-   "covers": "Amendment and revocation graph, checked against UU 12/2011"
-  },
-  {
    "repo": "shinnc/malaysia-law-lean",
    "section": "jurisdiction",
    "region": "Asia and Pacific",
@@ -1316,18 +1339,624 @@
    "method": "Symboleo"
   },
   {
+   "repo": "santiberis/lean-latam-law",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "Five Latin American countries",
+   "covers": "340 statutes of Mexico, Colombia, Chile, Argentina and Uruguay; cross-border tax cliffs"
+  },
+  {
+   "repo": "santiberis/godel-americas",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "Eight countries of the Americas",
+   "covers": "Gödel's constitutional loophole, compared across eight constitutions"
+  },
+  {
+   "repo": "santiberis/lean-usmca",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "United States, Mexico and Canada",
+   "covers": "The USMCA treaty: automotive rules of origin and digital trade"
+  },
+  {
+   "repo": "aperswal/lean-treaty-law",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "Treaties",
+   "covers": "The UN Treaty Series: references in 16,206 treaties checked",
+   "method": "Python, Lean 4"
+  },
+  {
+   "repo": "Godeloop/us-constitution-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States",
+   "covers": "The Constitution and its 27 amendments as queryable rules"
+  },
+  {
+   "repo": "arniber21/ustax",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States",
+   "covers": "Federal income tax for 2024: Form 1040 checked against the IRS's engine, arithmetic proved"
+  },
+  {
+   "repo": "richardsondx/lean-manitoba-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: Manitoba",
+   "covers": "C.C.S.M. Acts and regulations, English and French; cross-references checked"
+  },
+  {
+   "repo": "richardsondx/lean-saskatchewan-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: Saskatchewan",
+   "covers": "Acts and regulations; cross-references checked"
+  },
+  {
+   "repo": "fiscalisto/leyes-mexico-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Mexico",
+   "covers": "Tax and labour law in force, federal and all 32 states: tax, payroll and social-security formulas"
+  },
+  {
+   "repo": "lucasputer/derecho-argentino-en-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Argentina",
+   "covers": "National law from InfoLEG, version by version; references followed to their targets"
+  },
+  {
+   "repo": "GustavFredrikson/lean-eu-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "European Union",
+   "covers": "47,957 EU acts: structure, cross-references, faults and definitions"
+  },
+  {
+   "repo": "ValentinStrach/eu-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "European Union",
+   "covers": "Regulations and directives in force as executable rules, with theorems; checks of the statute book"
+  },
+  {
    "repo": "pzauner/eu-law-lean",
    "section": "jurisdiction",
    "region": "Europe",
    "jurisdiction": "European Union",
-   "covers": "61 EU acts (AI Act, GDPR, Data Act, DMA, DSA, DORA, CRA, eIDAS, ePrivacy, NIS-2, CER, E-Commerce, GPSR, PSD2, PAD, SEPA, CBPR2, IFReg, AMLR, TFR II, MiCA, ESPR, Machinery, CPC, EAA, DSM, Trade Secrets, Whistleblower, Platform Work, Pay Transparency, Roaming, Open Internet/TSM, DGA, Open Data/HVD, P2B, Geoblocking, Brussels Ia, Rome I/II, PLD, CRD, Consumer ADR, CCD2, MCD, UCTD, UCPD, RAD, Sale/Digital Content, PPWR, Batteries, CSDDD, EUDR, Forced Labour, R2R) & 425 findings"
+   "covers": "30 EU acts, among them the AI Act, GDPR, DSA and DMA; quotations checked against the official text"
+  },
+  {
+   "repo": "DakotaTexas/code-du-travail-renvois",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "France",
+   "covers": "Code du travail: 283 references to articles that no longer exist"
+  },
+  {
+   "repo": "ragbase/lean-code-du-travail",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "France",
+   "covers": "Code du travail: 16,449 references checked, 281 broken"
+  },
+  {
+   "repo": "microchipgnu/portugalean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Portugal",
+   "covers": "The Constitution and eight codes: cross-references checked"
+  },
+  {
+   "repo": "johnb8005/lean-swiss-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Switzerland",
+   "covers": "Federal law in force in German, French and Italian: cross-references and an ontology"
+  },
+  {
+   "repo": "devskale/lean4austrianlaw",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Austria",
+   "covers": "Federal law tied to the RIS, starting with procurement thresholds (BVergG 2018)"
+  },
+  {
+   "repo": "MorkMindy74/calculemus_lean_it",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Italy",
+   "covers": "Errors in Italian law in force: state and regional law, references to EU law"
+  },
+  {
+   "repo": "modikalch42-oss/uk-lean-formalation",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "United Kingdom",
+   "covers": "Every Act on legislation.gov.uk: 412,488 cross-references checked"
+  },
+  {
+   "repo": "joangorting/lean-danish-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Denmark",
+   "covers": "10,142 laws and executive orders: structure and cross-references"
+  },
+  {
+   "repo": "sbf-developer/Danish-Constitution-Grundloven-LEAN",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Denmark",
+   "covers": "The 1953 Constitutional Act and the Act of Succession as typed rules"
+  },
+  {
+   "repo": "docceri/finnishlawlean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Finland",
+   "covers": "Finlex consolidated legislation: cross-references checked"
+  },
+  {
+   "repo": "legalcode-md/lean-icelandic-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Iceland",
+   "covers": "Laws and regulations in force: references and relations checked"
+  },
+  {
+   "repo": "Mati46p/pl-law-verify",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Poland",
+   "covers": "Polish law in force, from the Sejm's ELI API"
+  },
+  {
+   "repo": "szilagyipal/lean-hungarian-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Hungary",
+   "covers": "Structure of the statute book: provisions and cross-references"
+  },
+  {
+   "repo": "attila-aranyi/hungarian-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Hungary",
+   "covers": "Structure and cross-references of each act"
+  },
+  {
+   "repo": "tgergo1/formal-fundamental-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Hungary",
+   "covers": "The Fundamental Law: who decides what, by what majority, within what deadline"
+  },
+  {
+   "repo": "cepice/lawcheck-cz",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Czechia",
+   "covers": "Czech law from e-Sbírka: broken references and contradictions; a small formal core in Lean",
+   "method": "Python, Lean 4"
+  },
+  {
+   "repo": "DorianSternVukotic/hr-tax-formal",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Croatia",
+   "covers": "Bylaws checked against their parent laws, the Constitution and EU law"
+  },
+  {
+   "repo": "sime443/lean-croatian-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Croatia",
+   "covers": "Dated statute index and article-level citation checks"
+  },
+  {
+   "repo": "alethialabs-io/murtvichlenove",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Bulgaria",
+   "covers": "Every cross-reference in Bulgarian law",
+   "method": "Python, Lean 4"
+  },
+  {
+   "repo": "ActiveTK/hourei-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Japan",
+   "covers": "Faults in Japanese law in force, proved as theorems"
+  },
+  {
+   "repo": "OdeenChang/cn-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "China",
+   "covers": "Cross-references in 4,456 laws and regulations"
+  },
+  {
+   "repo": "mammut001/lean-law-cn",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "China",
+   "covers": "The Civil Code and Labour Contract Law in full; 1,713 national documents"
+  },
+  {
+   "repo": "vespertinewater/PRCLaw",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "China",
+   "covers": "The Legislation Law, and the Civil Code's priority of security interests in movables"
+  },
+  {
+   "repo": "futuremeng/OpenLaw",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "China",
+   "covers": "A traceable legal knowledge base, with a drug-regulation corpus in Lean",
+   "method": "Go, Lean 4"
+  },
+  {
+   "repo": "sk1122/pramana",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "India",
+   "covers": "The Constitution and central Acts"
+  },
+  {
+   "repo": "advocu/lean-indian-constitution",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "India",
+   "covers": "The Constitution: structural checks and a graded audit"
+  },
+  {
+   "repo": "prajwalsouza/indian-laws-in-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "India",
+   "covers": "Selected provisions: 11 articles of the Constitution and the Right to Education Act"
+  },
+  {
+   "repo": "BuildIndus/PakistanLawFormalized",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Pakistan",
+   "covers": "Federal law and the 1973 Constitution, with a model of constitutional procedure"
+  },
+  {
+   "repo": "Faustus-Faber/StateMachineBD",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Bangladesh",
+   "covers": "The Constitution, 1972 to 2026, as a state machine",
+   "method": "Lean 4, Z3, TLA+"
+  },
+  {
+   "repo": "dhrupo/banglar-songbidhan",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Bangladesh",
+   "covers": "The Constitution, checked against its amendment notes"
+  },
+  {
+   "repo": "pratikkuikel/sambidhancheck",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Nepal",
+   "covers": "The 2015 Constitution and its amendments, replayed letter by letter"
+  },
+  {
+   "repo": "rnlwpql0928-ui/kr-law-atlas",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "South Korea",
+   "covers": "Statutes mapped and checked, starting with the Capital Markets Act"
+  },
+  {
+   "repo": "yyw0220-rgb/lean-kr-law",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "South Korea",
+   "covers": "1,146 citations in the Constitution, Civil Act and Arbitration Act"
+  },
+  {
+   "repo": "yanadsl/tw-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Taiwan",
+   "covers": "11,809 laws: 250,188 references checked",
+   "method": "Python, Lean 4"
+  },
+  {
+   "repo": "DarthDanAmesh/CoK2010inLean4",
+   "section": "jurisdiction",
+   "region": "Africa",
+   "jurisdiction": "Kenya",
+   "covers": "Figures the 2010 Constitution states in words, each tied to a quotation"
+  },
+  {
+   "repo": "titusng0110/Hohfeld-McCarthy-Calculus",
+   "section": "framework",
+   "covers": "Hohfeldian relations, institutional actions and four-valued legal snapshots",
+   "method": "Lean 4, Haskell"
+  },
+  {
+   "repo": "thecharter/charter",
+   "section": "approach",
+   "covers": "Charter: a language for institutions (constitutions, contracts, statutes), with Lean proofs",
+   "method": "Charter, Lean 4"
+  },
+  {
+   "repo": "Flecart/deontic",
+   "section": "approach",
+   "covers": "A defeasible deontic logic reasoner for normative rules",
+   "method": "Python"
+  },
+  {
+   "repo": "hhr2449/LawDiff",
+   "section": "tool",
+   "covers": "What changes between two versions of a computational regulation, checked in Lean"
+  },
+  {
+   "repo": "marcodelpin/tollens",
+   "section": "tool",
+   "covers": "Arguments checked in Lean, among them court rulings and legal systems"
+  },
+  {
+   "repo": "williamsinitiativesltd/uk-tax-rules-checker",
+   "section": "tool",
+   "covers": "Tests tax software against cited cases for three UK tax rules",
+   "method": "Python, Lean 4"
+  },
+  {
+   "repo": "mejiasd3v/spanish-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Spain",
+   "covers": "Spanish legislation as Lean data, with proofs about its structure"
+  },
+  {
+   "repo": "maria-rcks/chiLEAN",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Chile",
+   "covers": "The Constitution, 1980 to 2026, every reform replayed and checked"
+  },
+  {
+   "repo": "Friebay/lt-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Lithuania",
+   "covers": "Nine codes from the official e-TAR texts; cross-references checked"
+  },
+  {
+   "repo": "paul-cch/frLEAN",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "France",
+   "covers": "The 1958 Constitution, with all 25 revision laws replayed"
+  },
+  {
+   "repo": "kledghq/law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "France",
+   "covers": "Every article of the 76 codes, with the rules apps need written in Catala",
+   "method": "Catala"
+  },
+  {
+   "repo": "JuliBD/lean-german-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Germany",
+   "covers": "Federal law: structural checks and a fault report"
+  },
+  {
+   "repo": "apapez/swiss-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Switzerland",
+   "covers": "Federal law in German, French and Italian: cross-references and language consistency"
+  },
+  {
+   "repo": "jessems/lean-swiss-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Switzerland",
+   "covers": "Federal acts in German, French and Italian: differences between the versions"
+  },
+  {
+   "repo": "pCwOrM/lean-tr-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Turkey",
+   "covers": "Turkish legislation in core Lean 4"
+  },
+  {
+   "repo": "MartinMikusat/lean-slovak-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Slovakia",
+   "covers": "4,865 instruments in force from Slov-Lex"
+  },
+  {
+   "repo": "darwin/lean-cz-taxes",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Czechia",
+   "covers": "Personal income tax and self-employed contributions, executable"
+  },
+  {
+   "repo": "festy23/lean-russian-laws",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Russia",
+   "covers": "The Constitution, chapter by chapter"
+  },
+  {
+   "repo": "aidxhxr/zakonlean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Russia",
+   "covers": "The Constitution and every change made to it"
+  },
+  {
+   "repo": "OlegVAkulov/lean-russia-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Russia",
+   "covers": "Russian law in force, on the lean-us-law model"
+  },
+  {
+   "repo": "Patsantre/obligations-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Russia",
+   "covers": "Law of obligations, following a doctrinal text (Sarbash)"
+  },
+  {
+   "repo": "santiberis/lean-rmf-sat-mx",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Mexico",
+   "covers": "The 2026 tax miscellany (RMF) checked against its statutes"
+  },
+  {
+   "repo": "crafter-research/leyes-pe",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Peru",
+   "covers": "Peruvian legislation from SPIJ, with a monitor of bills"
+  },
+  {
+   "repo": "kaijin7/constitution-ec",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Ecuador",
+   "covers": "The Constitution",
+   "method": "Lean 4, Python"
+  },
+  {
+   "repo": "cgarciae/lean-colombian-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Colombia",
+   "covers": "Structure, citations and statutory proofs; a bill linter"
+  },
+  {
+   "repo": "nochinxx/venLEAN",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Venezuela",
+   "covers": "The Constitution and its chain of amendments"
+  },
+  {
+   "repo": "igBerroteran/lean-venezuelan-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Venezuela",
+   "covers": "The Constitution and the Official Gazette: structure"
+  },
+  {
+   "repo": "jkuncheria/nyc-apartment-law-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States: New York City",
+   "covers": "15 city and state housing rules: the worst apartment you can legally rent"
+  },
+  {
+   "repo": "richardsondx/lean-northwest-territories-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: Northwest Territories",
+   "covers": "Acts and regulations, English and French"
+  },
+  {
+   "repo": "richardsondx/lean-yukon-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: Yukon",
+   "covers": "Acts and regulations: structure and references"
+  },
+  {
+   "repo": "richardsondx/lean-nunavut-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: Nunavut",
+   "covers": "Acts and regulations, English and French"
   },
   {
    "repo": "ctf714/lean-china-law",
    "section": "jurisdiction",
    "region": "Asia and Pacific",
    "jurisdiction": "China",
-   "covers": "Central PRC statutes, administrative regulations and judicial interpretations; Legislation Law hierarchy and proved faults"
+   "covers": "Central statutes, regulations and judicial interpretations, ranked under the Legislation Law"
+  },
+  {
+   "repo": "aidxhxr/atazanlean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Kazakhstan",
+   "covers": "The Constitution and every law that amended it"
+  },
+  {
+   "repo": "kaminskypavel/lean-israeli-law",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Israel",
+   "covers": "6,204 laws and regulations from the Open Law Book"
+  },
+  {
+   "repo": "000hen/tw-law-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Taiwan",
+   "covers": "Statute cross-references checked to exist",
+   "method": "Python, Lean 4"
+  },
+  {
+   "repo": "slj1618/lean_law",
+   "section": "jurisdiction",
+   "region": "Africa",
+   "jurisdiction": "Cameroon",
+   "covers": "Payroll tax rules from the French and English texts"
+  },
+  {
+   "repo": "Zaangazowanie/rsa-lean",
+   "section": "jurisdiction",
+   "region": "Africa",
+   "jurisdiction": "South Africa",
+   "covers": "The 1996 Constitution"
+  },
+  {
+   "repo": "Zaangazowanie/bw-lean",
+   "section": "jurisdiction",
+   "region": "Africa",
+   "jurisdiction": "Botswana",
+   "covers": "The Constitution and every change since 2019"
+  },
+  {
+   "repo": "lszoszk/iccpr-lean",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "Treaties",
+   "covers": "ICCPR: structure, five authentic texts, limitation clauses, derogations"
+  },
+  {
+   "repo": "santiberis/lean-lex",
+   "section": "framework",
+   "covers": "Legal rule kernel: four-valued, bitemporal, defeasible, contrary-to-duty"
+  },
+  {
+   "repo": "Zaangazowanie/law-lean-core",
+   "section": "framework",
+   "covers": "Shared kernel for national law: text, references, amendments, majorities"
   }
  ]
 }
