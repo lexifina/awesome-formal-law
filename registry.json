@@ -281,7 +281,7 @@
    "section": "jurisdiction",
    "region": "Europe",
    "jurisdiction": "European Union",
-   "covers": "41 EU acts (AI Act, GDPR, Data Act, DMA, DSA, DORA, CRA, eIDAS, ePrivacy, NIS-2, E-Commerce, GPSR, PSD2, SEPA, MiCA, Machinery, EAA, DSM, Trade Secrets, DGA, P2B, Geoblocking, Brussels Ia, Rome I/II, PLD, CRD, CCD2, UCTD, UCPD, RAD, Sale/Digital Content, PPWR, R2R) & 244 findings"
+   "covers": "42 EU acts (AI Act, GDPR, Data Act, DMA, DSA, DORA, CRA, eIDAS, ePrivacy, NIS-2, E-Commerce, GPSR, PSD2, SEPA, MiCA, Machinery, CPC, EAA, DSM, Trade Secrets, DGA, P2B, Geoblocking, Brussels Ia, Rome I/II, PLD, CRD, CCD2, UCTD, UCPD, RAD, Sale/Digital Content, PPWR, R2R) & 252 findings"
   },
   {
    "repo": "MaCeeeee/konflikt-lesarten",
