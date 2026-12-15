@@ -2317,6 +2317,13 @@
    "covers": "Laws and regulations: structure and cross-references"
   },
   {
+   "repo": "assafch/lean-israel-pension",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Israel",
+   "covers": "Pension and retirement tax: mandatory pension, Form 161d, Amendment 190"
+  },
+  {
    "repo": "mfurkanakinci/lean-echr",
    "section": "jurisdiction",
    "region": "Multi-jurisdiction",
