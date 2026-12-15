@@ -866,6 +866,11 @@
    "covers": "Map of Lean law projects, with a synthesis of their methods"
   },
   {
+   "repo": "ukituki/awesome-proofs",
+   "section": "list",
+   "covers": "Directory of public Lean projects applied outside pure maths, including law"
+  },
+  {
    "repo": "lexifina/tax-code-search",
    "section": "data",
    "covers": "Drafting faults found in tax law, with the list of laws searched"
