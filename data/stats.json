@@ -298,19 +298,6 @@
   "files": 116,
   "truncated": false
  },
- "lexifina/lean-brazil-law": {
-  "full_name": "lexifina/lean-brazil-law",
-  "stars": 1,
-  "forks": 0,
-  "license": "CC0-1.0",
-  "created": "2026-12-06",
-  "pushed": "2026-12-10",
-  "archived": false,
-  "language": "Lean",
-  "lean_files": 1305,
-  "files": 1399,
-  "truncated": false
- },
  "bruno-lambreht/lean-br-law": {
   "full_name": "bruno-lambreht/lean-br-law",
   "stars": 0,
@@ -803,19 +790,6 @@
   "language": "Lean",
   "lean_files": 10335,
   "files": 10579,
-  "truncated": false
- },
- "lexifina/lean-romania-law": {
-  "full_name": "lexifina/lean-romania-law",
-  "stars": 1,
-  "forks": 0,
-  "license": "CC0-1.0",
-  "created": "2026-12-06",
-  "pushed": "2026-12-06",
-  "archived": false,
-  "language": "Lean",
-  "lean_files": 1211,
-  "files": 1286,
   "truncated": false
  },
  "mfurkanakinci/lean-turkish-law": {
@@ -2049,19 +2023,6 @@
   "created": "2020-07-05",
   "pushed": "2026-08-24",
   "archived": false
- },
- "lexifina/lean-africa-law": {
-  "full_name": "lexifina/lean-africa-law",
-  "stars": 0,
-  "forks": 0,
-  "license": "CC0-1.0",
-  "created": "2026-12-10",
-  "pushed": "2026-12-10",
-  "archived": false,
-  "language": "Lean",
-  "lean_files": 19203,
-  "files": 19491,
-  "truncated": false
  },
  "lefttocodify/open-world-laws": {
   "full_name": "lefttocodify/open-world-laws",

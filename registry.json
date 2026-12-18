@@ -212,13 +212,6 @@
    "covers": "Tax Code (Decreto Legislativo 230)"
   },
   {
-   "repo": "lexifina/lean-brazil-law",
-   "section": "jurisdiction",
-   "region": "Americas",
-   "jurisdiction": "Brazil",
-   "covers": "Federal law in force"
-  },
-  {
    "repo": "bruno-lambreht/lean-br-law",
    "section": "jurisdiction",
    "region": "Americas",
@@ -487,13 +480,6 @@
    "region": "Europe",
    "jurisdiction": "Hungary",
    "covers": "Hungarian law as data; cross-references checked"
-  },
-  {
-   "repo": "lexifina/lean-romania-law",
-   "section": "jurisdiction",
-   "region": "Europe",
-   "jurisdiction": "Romania",
-   "covers": "Law in force"
   },
   {
    "repo": "mfurkanakinci/lean-turkish-law",
@@ -1095,13 +1081,6 @@
    "section": "approach",
    "covers": "eFLINT, a language for executable norm specifications: reference implementation",
    "method": "eFLINT"
-  },
-  {
-   "repo": "lexifina/lean-africa-law",
-   "section": "jurisdiction",
-   "region": "Multi-jurisdiction",
-   "jurisdiction": "African countries",
-   "covers": "African law in force, country by country: 7 countries so far"
   },
   {
    "repo": "lefttocodify/open-world-laws",
