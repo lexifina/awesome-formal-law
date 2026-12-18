@@ -332,13 +332,6 @@
    "method": "Bend"
   },
   {
-   "repo": "PrinceOfWales-1/welsh-law-lean",
-   "section": "jurisdiction",
-   "region": "Europe",
-   "jurisdiction": "United Kingdom: Wales",
-   "covers": "Acts and Measures of the Senedd"
-  },
-  {
    "repo": "benfavre/impots-lean",
    "section": "jurisdiction",
    "region": "Europe",
@@ -1548,13 +1541,6 @@
    "covers": "The Civil Code and Labour Contract Law in full; 1,713 national documents"
   },
   {
-   "repo": "vespertinewater/PRCLaw",
-   "section": "jurisdiction",
-   "region": "Asia and Pacific",
-   "jurisdiction": "China",
-   "covers": "The Legislation Law, and the Civil Code's priority of security interests in movables"
-  },
-  {
    "repo": "futuremeng/OpenLaw",
    "section": "jurisdiction",
    "region": "Asia and Pacific",
@@ -2091,13 +2077,6 @@
    "covers": "The statute book: contradictions and gaps"
   },
   {
-   "repo": "coerent-ro/coerent",
-   "section": "jurisdiction",
-   "region": "Europe",
-   "jurisdiction": "Romania",
-   "covers": "The Fiscal Code: calculations with traced proofs"
-  },
-  {
    "repo": "vladknysh/ua-law",
    "section": "jurisdiction",
    "region": "Europe",
@@ -2497,7 +2476,7 @@
    "covers": "Contradictions in state, entity, Brčko and cantonal legislation, each proved"
   },
   {
-   "repo": "QuiqueAlfa/lean-derecho-espanol",
+   "repo": "QuiqueAlfa/lean-derecho-es",
    "section": "jurisdiction",
    "region": "Europe",
    "jurisdiction": "Spain",
@@ -2544,6 +2523,293 @@
    "section": "approach",
    "covers": "Python-like language for laws and contracts, with solver checks for conflicts, gaps and cycles",
    "method": "Stone, Z3"
+  },
+  {
+   "repo": "advocu/lean-supreme-court-rules-2013",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "India",
+   "covers": "Supreme Court Rules 2013: structure and cross-references"
+  },
+  {
+   "repo": "akhil-619/taxlean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "India",
+   "covers": "Income-tax Act 2025 and Income-tax Rules 2026: tax computation and cross-references"
+  },
+  {
+   "repo": "AlejandroPinedo/lexverify-pe",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Peru",
+   "covers": "Peruvian statutes in force: invariants and documented inconsistencies"
+  },
+  {
+   "repo": "assafch/lean-israel-pension",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Israel",
+   "covers": "Pension law: mandatory pension order, cross-references and pension tax rules"
+  },
+  {
+   "repo": "Calcutatator/uk-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "United Kingdom",
+   "covers": "UK legislation: citations, wording, commencement and territorial extent"
+  },
+  {
+   "repo": "coerent-ro/coerent-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Romania",
+   "covers": "Fiscal Code: dividend tax and social contributions, with proofs and rule data"
+  },
+  {
+   "repo": "crafter-research/economia-pe",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Peru",
+   "covers": "Income tax and fine amounts, checked at their boundaries"
+  },
+  {
+   "repo": "elazarg/law",
+   "section": "approach",
+   "covers": "A rule language for legal clauses, evidence and trials, built on Lean 4"
+  },
+  {
+   "repo": "elazarg/normative-metatheory",
+   "section": "framework",
+   "covers": "General theory of normative systems: duties, powers and rulings"
+  },
+  {
+   "repo": "esploro-group/carveout",
+   "section": "jurisdiction",
+   "region": "Multi-jurisdiction",
+   "jurisdiction": "European Union, United Kingdom and United States",
+   "covers": "MiCA, UK FSMA and FCA rules, US SEC rules: source-pinned checks"
+  },
+  {
+   "repo": "esploro-group/lexcore",
+   "section": "framework",
+   "covers": "Financial regulation provisions pinned to their source text, partly formalised"
+  },
+  {
+   "repo": "guustgoossens/belgian-law-formal",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Belgium",
+   "covers": "Federal and regional law and accounting law: statutory findings"
+  },
+  {
+   "repo": "hughbe/cpr-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "United Kingdom",
+   "covers": "Civil Procedure Rules 1998 (England and Wales)"
+  },
+  {
+   "repo": "ImLunaHey/uk-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "United Kingdom",
+   "covers": "Automated consistency checks of UK legislation",
+   "method": "Stone"
+  },
+  {
+   "repo": "intelemi/ecuador-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Ecuador",
+   "covers": "Structure of government and the legal order",
+   "method": "Lean 4, Z3"
+  },
+  {
+   "repo": "IvanPayan/lean-dret-andorra",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Andorra",
+   "covers": "Internal cross-references of legislation in force"
+  },
+  {
+   "repo": "jyrkialakuijala/finnish-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Finland",
+   "covers": "Core Finnish legislation, machine-checked"
+  },
+  {
+   "repo": "lean-cn-law/lean4terms",
+   "section": "framework",
+   "covers": "Enterprise agreements and platform terms tested against court disputes",
+   "method": "Lean 4, Z3"
+  },
+  {
+   "repo": "leolca/lean-br-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Brazil",
+   "covers": "Federal legislation: formal analysis and structural linting"
+  },
+  {
+   "repo": "leonagel/lawn",
+   "section": "framework",
+   "covers": "Machine-checked legal arguments"
+  },
+  {
+   "repo": "liubosdzl33/lean4-au-law",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Australia",
+   "covers": "Australian legislation, pinned to source"
+  },
+  {
+   "repo": "lovvask/lovvask",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Norway",
+   "covers": "Drafting linter and verified amendment calculus for Norwegian statutes"
+  },
+  {
+   "repo": "luistodobom/pt_lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Portugal",
+   "covers": "Portuguese legislation from official consolidated texts"
+  },
+  {
+   "repo": "mejiasd3v/crypto-tax-lean",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States",
+   "covers": "Crypto-asset tax arithmetic and Form 1099-DA reporting"
+  },
+  {
+   "repo": "mejiasd3v/delaware-franchise-tax-cli",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States: Delaware",
+   "covers": "Delaware franchise tax: the two calculation methods compared"
+  },
+  {
+   "repo": "MikeChongCan/lean-bill-c22",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada",
+   "covers": "Bill C-22 (Lawful Access Act, 2026) and the constitutional tests applied to it"
+  },
+  {
+   "repo": "mischasigtermans/welsh-law-lean",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "United Kingdom: Wales",
+   "covers": "Acts and Measures of the Senedd: cross-reference audit"
+  },
+  {
+   "repo": "muratataturo/japan-law-as-code",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Japan",
+   "covers": "Japanese statute articles linked to executable determinations"
+  },
+  {
+   "repo": "pavelkudrna83/lean-czech-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Czechia",
+   "covers": "Consistency checks of Czech law from the e-Sbírka open data"
+  },
+  {
+   "repo": "provengmp/rules",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States",
+   "covers": "FDA good manufacturing practice regulations as rules"
+  },
+  {
+   "repo": "raphaelmans/ph-compliance-lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "Philippines",
+   "covers": "Bounded compliance rules (proof of concept)"
+  },
+  {
+   "repo": "reaganm99/China-Local-Rules-in-Lean",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "China",
+   "covers": "Local government rules and normative documents of provinces, cities and counties"
+  },
+  {
+   "repo": "richardsondx/lean-nova-scotia-law",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: Nova Scotia",
+   "covers": "Every consolidated statute and regulation"
+  },
+  {
+   "repo": "salvaluslaw/lean4hk-law",
+   "section": "jurisdiction",
+   "region": "Asia and Pacific",
+   "jurisdiction": "China: Hong Kong",
+   "covers": "Education statutes, for teaching"
+  },
+  {
+   "repo": "sandsowkd/lean-colorado-laws",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States: Colorado",
+   "covers": "State statutes and municipal codes and how they interact"
+  },
+  {
+   "repo": "SeanC818/lean-irish-law",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Ireland",
+   "covers": "Irish legislation: formal verification and structural linting"
+  },
+  {
+   "repo": "simistern/lean-ontario-rta",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "Canada: Ontario",
+   "covers": "Residential Tenancies Act 2006, its regulations and the LTB rules"
+  },
+  {
+   "repo": "theonaciri/bugdeloi",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "France",
+   "covers": "French computable law in Catala",
+   "method": "Catala"
+  },
+  {
+   "repo": "vinicius-pi/selden-transfer-audit",
+   "section": "framework",
+   "covers": "Transfer of approvals across conflicting readings of a policy rule"
+  },
+  {
+   "repo": "yousefebrahimi0/auditoria-legislativa",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "Portugal",
+   "covers": "National, Azores and Madeira legislation: broken references and numbering errors"
+  },
+  {
+   "repo": "MasterSwords1/openfisca-morocco",
+   "section": "jurisdiction",
+   "region": "Africa",
+   "jurisdiction": "Morocco",
+   "covers": "Moroccan tax and benefit system",
+   "method": "OpenFisca"
+  },
+  {
+   "repo": "captaincole/OpenReturn",
+   "section": "jurisdiction",
+   "region": "Americas",
+   "jurisdiction": "United States",
+   "covers": "US federal and California 2025 individual income tax: line-by-line return computation"
   }
  ]
 }
