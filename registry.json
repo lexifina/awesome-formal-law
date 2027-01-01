@@ -2810,6 +2810,14 @@
    "region": "Americas",
    "jurisdiction": "United States",
    "covers": "US federal and California 2025 individual income tax: line-by-line return computation"
+  },
+  {
+   "repo": "rosybloom-studio/eu-compliance-gates",
+   "section": "jurisdiction",
+   "region": "Europe",
+   "jurisdiction": "European Union",
+   "covers": "EU Machinery Regulation harmonised-standards restrictions (Decision (EU) 2026/2813) and EU/UK CBAM thresholds",
+   "method": "Python"
   }
  ]
 }
